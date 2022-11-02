@@ -6,7 +6,7 @@
 
 ### [Tutorial Svar](https://github.com/Mikkel00Lofvall/StudieTeknik/wiki/Tutorial-Svar)
 
-### [Softwareudviklingsmodel](https://github.com/Mikkel00Lofvall/StudieTeknik/wiki/Softwareudviklingsmodel)
+### [Softwareudviklingsmodel](https://github.com/Mikkel00Lofvall/StudieTeknik/wiki/Softwareudviklingsmodel))
 
 
 
