@@ -6,8 +6,8 @@
 
 ### [Tutorial Svar](https://github.com/Mikkel00Lofvall/StudieTeknik/wiki/Tutorial-Svar)
 
-### * [Softwareudviklingsmodel](https://github.com/Mikkel00Lofvall/StudieTeknik/wiki/Softwareudviklingsmodel)
-### * [User Story](https://github.com/Mikkel00Lofvall/StudieTeknik/wiki/User-Story)
+#### - [Softwareudviklingsmodel](https://github.com/Mikkel00Lofvall/StudieTeknik/wiki/Softwareudviklingsmodel)
+#### - [User Story](https://github.com/Mikkel00Lofvall/StudieTeknik/wiki/User-Story)
 
 
 
