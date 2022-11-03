@@ -11,6 +11,9 @@
 #### - [User Story](https://github.com/Mikkel00Lofvall/StudieTeknik/wiki/User-Story)
 #### - [Use Case](https://github.com/Mikkel00Lofvall/StudieTeknik/wiki/use-case)
 
+### - [Design](https://github.com/Mikkel00Lofvall/StudieTeknik/wiki/Design)
+
+
 
 
 
