@@ -4,9 +4,10 @@
 
 ### [Tutorial](https://www.markdowntutorial.com/)
 
-### [Tutorial Svar](https://github.com/Mikkel00Lofvall/StudieTeknik/wiki/Tutorial-Svar)
+
 
 ### Øvelser:
+#### - [Tutorial Svar](https://github.com/Mikkel00Lofvall/StudieTeknik/wiki/Tutorial-Svar)
 #### - [Softwareudviklingsmodel](https://github.com/Mikkel00Lofvall/StudieTeknik/wiki/Softwareudviklingsmodel)
 #### - [User Story](https://github.com/Mikkel00Lofvall/StudieTeknik/wiki/User-Story)
 #### - [Use Case](https://github.com/Mikkel00Lofvall/StudieTeknik/wiki/use-case)
