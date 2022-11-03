@@ -1,5 +1,6 @@
 ### wireframe:
-![wireframe](https://user-images.githubusercontent.com/100564664/199692739-7a85ad0f-16d1-47e8-b8cb-29e0f15ffd72.PNG)
+![wireframe](https://user-images.githubusercontent.com/100564664/199696422-951d62ac-6407-4f6c-b18b-2415b1fd29f3.PNG)
+
 
 ### mockup:
 ![mockup part 1](https://user-images.githubusercontent.com/100564664/199692750-52deda9f-e81d-4a0e-8df5-f3063702138f.PNG)
