@@ -1,8 +1,10 @@
-
+### italic and Bold
 ![1](https://user-images.githubusercontent.com/100564664/198993361-291d15b7-5a7c-418f-ae6b-397170983dc3.PNG)
 ![2](https://user-images.githubusercontent.com/100564664/198993364-5daba135-40a7-463c-b350-eb18318510f3.PNG)
 ![3](https://user-images.githubusercontent.com/100564664/198993365-9ce86b8d-cf95-42ba-b6c9-29859c0e5681.PNG)
 ![4](https://user-images.githubusercontent.com/100564664/198993366-258cfcba-220e-4ed2-82b8-2fd6b1d1c5f2.PNG)
+
+### Header
 ![5](https://user-images.githubusercontent.com/100564664/198993368-3dc77a5f-3ec2-44cb-b3a9-a92fbfe4e65f.PNG)
 ![6](https://user-images.githubusercontent.com/100564664/198993371-2c93cb04-64ff-418e-b988-67ff2a17f332.PNG)
 ![7](https://user-images.githubusercontent.com/100564664/198993374-321ed01b-74ee-4f2d-a206-cff1fa6222a7.PNG)
