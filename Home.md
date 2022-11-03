@@ -2,7 +2,7 @@
 
 ### [Se Målpind](https://github.com/Mikkel00Lofvall/StudieTeknik/wiki/M%C3%A5lpind)
 
-### [My Kanbanboard]()
+### [My Kanbanboard](https://github.com/users/Mikkel00Lofvall/projects/1)
 
 ### [Tutorial](https://www.markdowntutorial.com/)
 
