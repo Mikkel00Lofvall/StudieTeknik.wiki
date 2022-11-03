@@ -7,8 +7,6 @@
 ### Header
 ![5](https://user-images.githubusercontent.com/100564664/198993368-3dc77a5f-3ec2-44cb-b3a9-a92fbfe4e65f.PNG)
 ![6](https://user-images.githubusercontent.com/100564664/198993371-2c93cb04-64ff-418e-b988-67ff2a17f332.PNG)
-
-### Links
 ![7](https://user-images.githubusercontent.com/100564664/198993374-321ed01b-74ee-4f2d-a206-cff1fa6222a7.PNG)
 ![8](https://user-images.githubusercontent.com/100564664/198993376-9e161783-1492-429d-9136-3ca78f1f0551.PNG)
 ![9](https://user-images.githubusercontent.com/100564664/198993378-7985ffaf-825a-4574-9763-3119c130906e.PNG)
@@ -29,4 +27,6 @@
 ![18](https://user-images.githubusercontent.com/100564664/198993349-c5c2a278-2c2e-430b-b057-04f18ebed332.PNG)
 ![19](https://user-images.githubusercontent.com/100564664/198993355-39ffdead-8a93-4562-910b-e0f929370bc3.PNG)
 ![20](https://user-images.githubusercontent.com/100564664/198993357-b309f0e5-566b-4aee-b478-34f66eda4640.PNG)
+
+### Paragraf
 ![21](https://user-images.githubusercontent.com/100564664/199699012-86c0ad51-0b27-4952-9cab-3c1985b14f2d.PNG)
