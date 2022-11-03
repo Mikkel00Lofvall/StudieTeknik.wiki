@@ -6,6 +6,7 @@
 
 ### [Tutorial Svar](https://github.com/Mikkel00Lofvall/StudieTeknik/wiki/Tutorial-Svar)
 
+### Øvelser:
 #### - [Softwareudviklingsmodel](https://github.com/Mikkel00Lofvall/StudieTeknik/wiki/Softwareudviklingsmodel)
 #### - [User Story](https://github.com/Mikkel00Lofvall/StudieTeknik/wiki/User-Story)
 #### - [Use Case](https://github.com/Mikkel00Lofvall/StudieTeknik/wiki/use-case)
