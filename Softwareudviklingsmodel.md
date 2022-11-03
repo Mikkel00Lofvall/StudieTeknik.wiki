@@ -1,8 +1,8 @@
-1. vandfald model
+1. vandfald model:
 det ville være dumt at prøve at lave en Agile model, når de kun bruger en software udvikler til jobbet
 
-2. Agile Model
-De ønsker at lave et video spil som regel har flere componenter til at færdiggøre det, flere teams ville være det oplagte til at få de forskellige features til at virke
+2. Agile Model:
+et videospil har flere componenter til sig, og det kræver flere teams, som skal sammen koordinere for at skabe et succesfult job.
 
-3. vandfald model
-de skriver i bunden at folk selv skal lære app'en at kende, så de regner med at app'en er færdiggjort før den bliver lagt ud.
+3. Agile Model:
+der mangler folk som skal teste det, fordi det er en app som andre skal bruge
