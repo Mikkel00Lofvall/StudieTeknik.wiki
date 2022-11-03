@@ -2,9 +2,13 @@
 
 ### [Se Målpind](https://github.com/Mikkel00Lofvall/StudieTeknik/wiki/M%C3%A5lpind)
 
+### [My Kanbanboard]()
+
 ### [Tutorial](https://www.markdowntutorial.com/)
 
 ### [Design](https://github.com/Mikkel00Lofvall/StudieTeknik/wiki/Design)
+
+
 
 ### Øvelser:
 #### - [Tutorial Svar](https://github.com/Mikkel00Lofvall/StudieTeknik/wiki/Tutorial-Svar)
